@@ -36,9 +36,3 @@ def analyze(symbol: str):
 @router.get("/market/{symbol}")
 def history(symbol: str):
     return engine.get_history(symbol)
-
-
-@router.get("/analyze/{symbol}")
-def analyze(symbol: str):
-    rows = engine.get_history(symbol)
-    return analyzer.analyze(symbol, rows)
