@@ -1,5 +1,11 @@
 # Market Analyst (Market AI)
 
++------------------------------------------------------------------------+
+|                                                                        |
+|                      M A R K E T - A N A L Y S T                       |
+|                                                                        |
++------------------------------------------------------------------------+
+
 FastAPI backend for market data analysis, indicators, confluence scoring, harvesting, and risk assessment.
 
 ## Requirements
